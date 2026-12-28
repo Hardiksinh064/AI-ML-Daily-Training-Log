@@ -21,9 +21,18 @@ This repository is my archive for **AI & ML Training (MCA / AY 2026–27)**. I a
 ## 📂 Repository Structure
 ```text
 AI-ML-Daily-Training-Log/
+├── Data-Cleaning-Pipeline/
+│   ├── class_work/          # Notebook done in class
+│   ├── exercises/           # Practice notebooks
+│   └── README.md
+├── DataSet/                 # Datasets used in the notebooks
 ├── Outlier-Detection/
 │   ├── class_work/          # Notebook done in class
-│   ├── exercises/           # Same method on five datasets
+│   ├── exercises/           # Practice notebooks
+│   └── README.md
+├── Simple-Linear-Regression/
+│   ├── class_work/          # Notebook done in class
+│   ├── exercises/           # Practice notebooks
 │   └── README.md
 └── README.md
 ```
@@ -35,6 +44,9 @@ AI-ML-Daily-Training-Log/
 | Topic | What I Did | Folder |
 | :--- | :--- | :---: |
 | **Outlier Detection** | Q-Q plots, histogram, boxplot, z-score outlier removal | [View](./Outlier-Detection) |
+| **Simple Linear Regression** | Model training, prediction, regression line, R² score | [View](./Simple-Linear-Regression) |
+| **Data Cleaning Pipeline** | Missing value imputation with Pipeline and ColumnTransformer | [View](./Data-Cleaning-Pipeline) |
+| **Datasets** | Data files used for practice | [View](./DataSet) |
 
 ---
 
