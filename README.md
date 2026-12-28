@@ -29,8 +29,8 @@ AI-ML-Daily-Training/
 ├── Day-02/                  # Pandas & Data Cleaning
 ├── Day-03/                  # Data Visualization (Matplotlib / Seaborn)
 ├── Projects/                # Mini-projects & case studies
-├── Datasets/                # Practice CSVs and sample data
-└── Certificates/            # Course & MOOC certificates
+└── Datasets/                # Practice CSVs and sample data
+
 ```
 
 ---
@@ -65,13 +65,10 @@ AI-ML-Daily-Training/
 ---
 
 ## 🏆 Certificates & Achievements
-- *Add your Infosys Springboard / Coursera / Kaggle certificates here*
-
 ---
 
 ## 🤝 Connect With Me
 - **GitHub:** [Your GitHub Profile](https://github.com/YOUR-USERNAME)
-- **LinkedIn:** [Your LinkedIn Profile](https://linkedin.com/in/YOUR-USERNAME)
 
 <div align="center">
   <sub>Consistent daily progress builds real skills. 🚀</sub>
